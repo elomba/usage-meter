@@ -1,0 +1,1 @@
+{ "name": "usage-meter", "version": "0.1.0", "description": "Band above the prompt showing context fill, 5h/7d rate-limit usage and session cost", "types": "./types/index.d.ts" }
